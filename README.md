@@ -34,6 +34,14 @@ It is intended for web and application interfaces: pages, screens, flows, compon
 
 For better results, fill in [the design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md).
 
+## Showcase
+
+See what the skill produces in [the Inspired Design showcase](https://djohnsonkc.github.io/inspired-design-showcase/), which presents the same content in eight themes.
+
+| Demo | What it is |
+| --- | --- |
+| [Friendly Phone](https://djohnsonkc.github.io/inspired-design-showcase/demos/friendly-phone/) | A phone interface concept built for simplicity and legibility: fixed home screen sections, labeled controls and oversized text. |
+
 ## Design philosophy
 
 > **Teach design judgment, not design taste.**
