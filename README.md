@@ -44,6 +44,16 @@ It is intended for web and application interfaces: pages, screens, flows, compon
 
 For better results, fill in [the design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md).
 
+## Quick concepts
+
+`concept` is a separate, much lighter skill for when you only want to see options. It renders one to three distinct design directions, one screen each, in a single file, with a short note on each. Then it stops so you can choose. When you pick one, it writes `DESIGN-DIRECTION.md` so later work can continue from it, with or without the full skill.
+
+```
+/concept 3 a booking page for first-time clinic patients
+```
+
+It runs only when you invoke it. Install it by copying `skills/concept` into your skills folder, the same way as the full skill. **Status: new and not yet benchmarked.**
+
 ## Design philosophy
 
 > **Teach design judgment, not design taste.**
