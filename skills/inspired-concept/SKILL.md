@@ -1,5 +1,5 @@
 ---
-name: concept
+name: inspired-concept
 description: Renders one to three distinct visual design directions for a page, screen or product as quick mockups, so a person can choose one before anything is built. Use only when the person invokes it.
 disable-model-invocation: true
 argument-hint: "[1-3] [what to design]"

@@ -38,13 +38,13 @@ For better results, fill in [the design brief template](skills/inspired-design/t
 
 ## Quick concepts
 
-`concept` is a separate, much lighter skill for when you only want to see options. It renders one to three distinct design directions, one screen each, in a single file, with a short note on each. Then it stops so you can choose. When you pick one, it writes `DESIGN-DIRECTION.md` so later work can continue from it, with or without the full skill.
+`inspired-concept` is a separate, much lighter skill for when you only want to see options. It renders one to three distinct design directions, one screen each, in a single file, with a short note on each. Then it stops so you can choose. When you pick one, it writes `DESIGN-DIRECTION.md` so later work can continue from it, with or without the full skill.
 
 ```
-/concept 3 a booking page for first-time clinic patients
+/inspired-concept 3 a booking page for first-time clinic patients
 ```
 
-It runs only when you invoke it. Install it by copying `skills/concept` into your skills folder, the same way as the full skill. **Status: new and not yet benchmarked.**
+It runs only when you invoke it, and it does not need the full skill installed. See [installation](#inspired-concept). **Status: new and not yet benchmarked.**
 
 ## Design philosophy
 
@@ -143,6 +143,26 @@ Copy-Item -Recurse inspired-design-skill\skills\inspired-design "$HOME\.claude\s
 
 For AI apps that accept skill uploads, a release zip is planned but not yet published.
 
+### Inspired concept
+
+The companion skill lives in the same repository and installs the same way. If the `skills` CLI offers a choice of skills, select `inspired-concept` as well as, or instead of, `inspired-design`.
+
+To copy it manually, from the same clone:
+
+macOS and Linux:
+
+```bash
+cp -r inspired-design-skill/skills/inspired-concept ~/.claude/skills/
+```
+
+Windows (PowerShell):
+
+```powershell
+Copy-Item -Recurse inspired-design-skill\skills\inspired-concept "$HOME\.claude\skills\"
+```
+
+Then invoke it with `/inspired-concept`. It is manual-only, so the AI never starts it on its own.
+
 ### Condensed instructions
 
 Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCTIONS.md) into project or custom assistant instructions, a repository-level agent instructions file, or the start of a conversation.
@@ -158,7 +178,7 @@ Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCT
 | Cursor | Full skill (skills CLI) or condensed instructions | Experimental |
 | GitHub Copilot | Full skill (skills CLI) or condensed instructions | Experimental |
 
-**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing.
+**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing. These statuses are for `inspired-design`; `inspired-concept` has not yet been benchmarked on any platform.
 
 ## Quality and verification
 

@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## What this repo is
 
-`inspired-design-skill` publishes the AI design skill `inspired-design`, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system, and a lightweight companion, `concept`, which renders one to three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
+`inspired-design-skill` publishes the AI design skill `inspired-design`, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system, and a lightweight companion, `inspired-concept`, which renders one to three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
 
 ## Intent
 
@@ -40,7 +40,7 @@ skills/inspired-design/          The skill. This folder is what users install.
     tells.md                     Floor, Reflex and Finish defaults.
     quality-gate.md              Evaluation dimensions, detailed checks and report format.
   templates/DESIGN-BRIEF.md      The brief users fill in.
-skills/concept/SKILL.md          Manual-only /concept skill: one screen per direction, then stop.
+skills/inspired-concept/SKILL.md  Manual-only /inspired-concept skill: one screen per direction, then stop.
 docs/DESIGN-INSTRUCTIONS.md      Condensed paste-in alternative for tools without the skill. Not an equivalent.
 docs/SOURCES.md                  Attribution and further reading. Kept outside the skill so it is never loaded.
 README.md                        Public landing page.
