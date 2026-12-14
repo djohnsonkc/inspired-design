@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## What this repo is
 
-`inspired-design-skill` publishes the AI design skill `inspired-design`, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system, and a lightweight companion, `inspired-concept`, which renders one to three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
+The `inspired-design` repo publishes the AI design skill of the same name, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system, and a lightweight companion, `inspired-concept`, which renders one to three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
 
 ## Intent
 
@@ -53,7 +53,7 @@ AGENTS.md                        This file. CLAUDE.md imports it.
 - **No product-specific examples inside `skills/`.** Anything there is treated as authority.
 - **Keep `SKILL.md` small.** Put detail in a reference file, and route to it from `SKILL.md`.
 - **Keep `docs/DESIGN-INSTRUCTIONS.md` in step.** When the skill's process or rules change, update the paste-in version to match.
-- **Keep the name.** The skill is `inspired-design` (frontmatter `name`, folder name, and "use the inspired-design skill" in templates). The repo is `inspired-design-skill`.
+- **Keep the name.** The skill is `inspired-design` (frontmatter `name`, folder name, and "use the inspired-design skill" in templates). The repo shares the name: `inspired-design`.
 - **Give a reason for every addition.** A new rule needs a plausible way of changing the model's output. A rule that is merely true doesn't qualify.
 - **Avoid fixed visual recipes.** Don't add example palettes, fonts or layouts that the model could copy as a house style. Teach decisions instead, with contrasting examples where needed.
 - **Universal first, platform second.** Design requirements stay platform-neutral. Web-specific verification and techniques carry a "Web:" label, so other platforms apply their own equivalent.
@@ -101,7 +101,7 @@ Benchmark briefs and results are kept outside this repository.
 ## Packaging a release
 
 ```bash
-cd skills && zip -r ../inspired-design-skill.zip inspired-design && cd ..
+cd skills && zip -r ../inspired-design.zip inspired-design && cd ..
 ```
 
-Attach `inspired-design-skill.zip` to the GitHub release for users of AI apps that accept skill uploads. Don't commit zips.
+Attach `inspired-design.zip` to the GitHub release for users of AI apps that accept skill uploads. Don't commit zips.

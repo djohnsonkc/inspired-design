@@ -23,7 +23,7 @@ It is intended for web and application interfaces: pages, screens, flows, compon
 1. Install the skill (Windows, manual and other options are under [installation](#installation-and-platform-compatibility)):
 
    ```bash
-   npx skills add https://github.com/djohnsonkc/inspired-design-skill
+   npx skills add https://github.com/djohnsonkc/inspired-design
    ```
 
    The CLI asks which agents to install it for. No skill support? Paste [the condensed instructions](docs/DESIGN-INSTRUCTIONS.md) into your tool's standing instructions instead.
@@ -120,7 +120,7 @@ Main always holds the latest benchmarked version.
 With the `skills` CLI:
 
 ```bash
-npx skills add https://github.com/djohnsonkc/inspired-design-skill
+npx skills add https://github.com/djohnsonkc/inspired-design
 ```
 
 Or copy it into your agent's skills folder manually. These examples use Claude Code's location; check your platform's documentation for its own.
@@ -128,17 +128,17 @@ Or copy it into your agent's skills folder manually. These examples use Claude C
 macOS and Linux:
 
 ```bash
-git clone https://github.com/djohnsonkc/inspired-design-skill
+git clone https://github.com/djohnsonkc/inspired-design
 mkdir -p ~/.claude/skills
-cp -r inspired-design-skill/skills/inspired-design ~/.claude/skills/
+cp -r inspired-design/skills/inspired-design ~/.claude/skills/
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/djohnsonkc/inspired-design-skill
+git clone https://github.com/djohnsonkc/inspired-design
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse inspired-design-skill\skills\inspired-design "$HOME\.claude\skills\"
+Copy-Item -Recurse inspired-design\skills\inspired-design "$HOME\.claude\skills\"
 ```
 
 For AI apps that accept skill uploads, a release zip is planned but not yet published.
@@ -152,13 +152,13 @@ To copy it manually, from the same clone:
 macOS and Linux:
 
 ```bash
-cp -r inspired-design-skill/skills/inspired-concept ~/.claude/skills/
+cp -r inspired-design/skills/inspired-concept ~/.claude/skills/
 ```
 
 Windows (PowerShell):
 
 ```powershell
-Copy-Item -Recurse inspired-design-skill\skills\inspired-concept "$HOME\.claude\skills\"
+Copy-Item -Recurse inspired-design\skills\inspired-concept "$HOME\.claude\skills\"
 ```
 
 Then invoke it with `/inspired-concept`. It is manual-only, so the AI never starts it on its own.
