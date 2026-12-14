@@ -2,7 +2,7 @@
 
 **Grounded in UX. Elevated by design intelligence.**
 
-See it in action: [showcase and demos](#showcase-and-demos).
+See it in action: [showcase and demos](https://djohnsonkc.github.io/inspired-design-showcase/demos/).
 
 An AI design skill that combines foundational UX principles with creative direction, design judgment, and thoughtful craftsmanship to elevate digital experiences beyond the ordinary.
 
@@ -17,14 +17,6 @@ Inspired Design is an open-source AI design skill from Inspired Effect, LLC. It 
 It is intended for web and application interfaces: pages, screens, flows, components, prototypes and dashboards, new or existing. Native platforms are only partly covered; web-specific checks are labeled, and the AI applies each platform's own equivalent elsewhere.
 
 **Status: experimental.** Being benchmarked and refined.
-
-## Showcase and demos
-
-| Demo | What it is |
-| --- | --- |
-| [Friendly Phone](https://djohnsonkc.github.io/inspired-design-showcase/demos/friendly-phone/) | A phone interface concept built for simplicity and legibility: fixed home screen sections, labeled controls and oversized text. |
-
-[The Inspired Design showcase](https://djohnsonkc.github.io/inspired-design-showcase/) presents the same content in eight themes.
 
 ## Quick start
 
