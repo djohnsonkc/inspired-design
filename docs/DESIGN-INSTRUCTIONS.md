@@ -7,4 +7,4 @@ The skill is a single instruction file, so tools without skill support can use t
 3. Paste it into your tool's standing instructions: project or custom assistant instructions, a repository-level agent instructions file, or the start of a conversation.
 4. Optionally, add [`skills/inspired-design/templates/DESIGN-BRIEF.md`](../skills/inspired-design/templates/DESIGN-BRIEF.md) to the project, or fill it in and save it as `DESIGN-BRIEF.md`.
 
-Pasted instructions behave like the skill, with two differences: they load on every conversation rather than only for interface work, and the instruction to use `templates/DESIGN-BRIEF.md` works only if you added the template. This method has not been benchmarked.
+Pasted instructions behave like the skill, with two differences: they load on every conversation rather than only for interface work, and the instruction to use `templates/DESIGN-BRIEF.md` works only if you added the template.
