@@ -2,7 +2,7 @@
 
 Attribution for the ideas in the inspired-design skill, and optional further reading. This file sits outside the skill folder, so the skill never loads it and never steers toward any named source. Nothing here is bundled, fetched or installed by the skill. Review their current contents and licenses before installing or redistributing anything, and prefer pinned, reviewed revisions.
 
-The quality gate's detailed checks are condensed from Vercel's Web Interface Guidelines and common accessibility practice.
+Several accessibility and verification rules draw on Vercel's Web Interface Guidelines and common accessibility practice. Some sources below shaped the previous, more exhaustive version of the skill.
 
 ## Specialist agent skills
 
@@ -21,7 +21,7 @@ If you install any of them alongside this skill:
 - For Extend, the project's own design system documentation is the lead authority, not any generic aesthetic skill.
 - For Refine and Audit, prefer critique guidance (Impeccable, Vercel).
 - For Create, pick product-UI or marketing guidance according to the actual surface.
-- If one of these is installed, use this skill for the brief, policy and gate, and defer to the installed skill for its specialty.
+- If one of these is installed, use this skill for the brief, UX foundations and verification, and defer to the installed skill for its specialty.
 
 ## Human-authored references
 
@@ -33,7 +33,7 @@ If you install any of them alongside this skill:
 
 ## Motion, interaction and art direction
 
-The motion and art direction references were shaped by a research brief that named the following as starting points. They are listed for attribution and further reading, not as styles to follow; award recognition was not treated as evidence of good usability.
+The previous version's motion and art direction references were shaped by a research brief that named the following as starting points. They are listed for attribution and further reading, not as styles to follow; award recognition was not treated as evidence of good usability.
 
 - Example experiences: apple.com/airpods-pro, stripe.com, linear.app, lusion.co, immersive-g.com, locomotive.ca, activetheory.net, obys.agency, cuberto.com, bruno-simon.com, hellomonday.com, resn.com.
 - Discovery galleries: awwwards.com, thefwa.com, cssdesignawards.com, recent.design, siteinspire.com, land-book.com, hoverstat.es, minimal.gallery, mobbin.com, pageflows.com, regards.design.
@@ -41,6 +41,8 @@ The motion and art direction references were shaped by a research brief that nam
 - Requirements: WCAG 2.2 SC 2.2.2 Pause, Stop, Hide; SC 2.3.3 Animation from Interactions; SC 2.5.1 Pointer Gestures; SC 2.5.7 Dragging Movements.
 
 ## Known disagreements
+
+Recorded while writing the previous version.
 
 - Heading and button case: Vercel's guidelines suggest Title Case; Anthropic's skill suggests sentence case. This skill follows the product's existing convention and falls back to sentence case.
 - How bold to be: Anthropic's skill moved from "bold on every axis" to "one justified risk". This skill follows the newer position.

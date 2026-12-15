@@ -14,9 +14,11 @@ Because good design should be more than functional. It should be remarkable.
 
 Inspired Design is an open-source AI design skill from Inspired Effect, LLC. It guides AI through a deliberate design process informed by the audience, purpose, context and desired experience, rather than predefined aesthetics or fashionable patterns.
 
-It is intended for web and application interfaces: pages, screens, flows, components, prototypes and dashboards, new or existing. Native platforms are only partly covered; web-specific checks are labeled, and the AI applies each platform's own equivalent elsewhere.
+Use it to create, extend, refine or evaluate web and application interfaces: pages, screens, flows, components, prototypes and dashboards. For non-web platforms, it applies each platform's own accessibility guidance in place of the web-specific rules.
 
-**Status: experimental.** Being benchmarked and refined.
+The whole skill is one instruction file of about 1,700 words, plus a brief template.
+
+**Status: experimental.** The current compact version has not yet been benchmarked.
 
 ## Quick start
 
@@ -26,7 +28,7 @@ It is intended for web and application interfaces: pages, screens, flows, compon
    npx skills add https://github.com/djohnsonkc/inspired-design
    ```
 
-   The CLI asks which agents to install it for. No skill support? Paste [the condensed instructions](docs/DESIGN-INSTRUCTIONS.md) into your tool's standing instructions instead.
+   The CLI asks which agents to install it for. No skill support? See [using it without skill support](#without-skill-support).
 
 2. Ask for interface work and name the skill:
 
@@ -34,17 +36,39 @@ It is intended for web and application interfaces: pages, screens, flows, compon
    Use the inspired-design skill. Build a booking page for first-time clinic patients so they can pick a time without calling.
    ```
 
-For better results, fill in [the design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md).
+## Start with intent
 
-## Quick concepts
+**Better briefs. Better decisions. Better design.**
 
-`inspired-concept` is a separate, much lighter skill for when you only want to see options. It renders one to three distinct design directions, one screen each, in a single file, with a short note on each. Then it stops so you can choose. When you pick one, it writes `DESIGN-DIRECTION.md` so later work can continue from it, with or without the full skill.
+Before asking AI to design something, say who it is for, what they need to accomplish, how it should feel and what success looks like. A few specific sentences are enough; you don't need a background in design.
+
+Describe what the design should accomplish, not only how it should look:
+
+| Instead of | Try |
+| --- | --- |
+| Use blue buttons. | Make the primary action unmistakable. |
+| Make it minimalist. | Keep attention on the task and remove distractions. |
+| Make it look professional. | Establish credibility with experienced professionals. |
+
+Explicit requirements are still respected. Outcomes simply leave more room for design judgment.
+
+Fill in [the design brief template](skills/inspired-design/templates/DESIGN-BRIEF.md) and save it as `DESIGN-BRIEF.md` in your project, where the skill reads it. Or let the AI help:
 
 ```
-/inspired-concept 3 a booking page for first-time clinic patients
+Use the inspired-design skill. Help me write a concise design brief for an app I want to create. Ask only questions that change the design, and save it as DESIGN-BRIEF.md.
 ```
 
-It runs only when you invoke it, and it does not need the full skill installed. See [installation](#inspired-concept). **Status: new and not yet benchmarked.**
+## Design directions first
+
+For a new product, page, screen or flow with no established direction, the skill stops once before building. It states the assumptions it made about the brief and shows three distinct design directions, one screen each, in a single file, with a short note on each and a recommendation.
+
+You can choose one, combine them ("the type from B, the layout from A") or redirect. The skill records the agreed direction in `DESIGN-DIRECTION.md`, then builds from it. Later work, in the same session or a new one, continues from that file.
+
+It skips this step for small changes, work inside an established design system, or when you ask it to build directly. You can also ask for directions at any time:
+
+```
+Use the inspired-design skill. Show me three directions for a booking page for first-time clinic patients.
+```
 
 ## Design philosophy
 
@@ -54,76 +78,54 @@ Inspired Design aims for strong standards of quality and no recognizable house s
 
 It brings together three disciplines. All three are essential, and none excuses a failure in another.
 
-- **UX foundations.** Information hierarchy, clear navigation and wayfinding, reduced effort, progressive disclosure, complete interaction states, accessibility (WCAG 2.2 AA) and responsive layouts.
-- **Design intelligence.** A concept derived from the subject, composition and rhythm, expressive typography, purposeful color, imagery, and motion with a purpose.
-- **Thoughtful craftsmanship.** Fidelity to existing design systems, attention to detail, working behavior rather than its appearance, and honest reporting of what was and was not verified.
+- **UX foundations.** Information architecture and hierarchy, clear navigation, reduced effort, feedback and error prevention, progressive disclosure, complete interaction states, accessibility (WCAG 2.2 AA) and responsive layouts.
+- **Design intelligence.** One organizing idea drawn from the purpose, audience and subject, expressed through composition, typography, color, imagery and motion with a purpose.
+- **Thoughtful craftsmanship.** Fidelity to existing design systems, real content, working behavior rather than its appearance, and honest reporting of what was and was not verified.
 
 How these show depends on the product, audience and context. A remarkable enterprise application and a remarkable marketing site look very different.
 
-It is designed to challenge generic decoration and generic minimalism equally; both are defaults nobody questioned. Familiar patterns stay when they serve people. It aims never to swap one predictable convention for another.
+It is designed to challenge generic decoration and generic minimalism equally; both are defaults nobody questioned. Familiar patterns stay when they serve people.
 
 ## How it works
 
-The process scales to the job: every step for a new product, page or flow; a short version for a component; scope preserved for a small fix; read-only for an audit.
+The process scales to the job: a small change is inspected, made and verified; a new experience gets the full sequence.
 
-1. **Context and mode.** Work from a brief. For a loose request, the AI drafts the brief, marks its guesses and confirms before large work.
-2. **Design authority.** Inspect the existing project and decide how much freedom the design system allows (see [design systems](#design-systems)).
-3. **References.** Learn transferable principles from inspiration, never layouts, branding or copy. The AI is instructed to say when it could not see a reference.
-4. **Plan, then check.** Hierarchy, flows and states first. Then one organizing concept; for new work, three directions that differ in concept, chosen on fit to the brief. Then ambition, a signature moment and theme. Any choice that would suit any product is justified or changed.
-5. **Build.** Semantic structure, real content, every relevant state, accessible interaction, and existing behavior preserved.
-6. **Evaluate and hand off.** Render and inspect where tools allow, fix within scope, and report what was verified.
+1. **Understand.** Who it is for, their tasks, what matters most, the constraints and any existing design system. It uses your `DESIGN-BRIEF.md` and `DESIGN-DIRECTION.md` when present, and asks only questions that change the outcome.
+2. **Apply UX foundations.** Hierarchy, navigation, feedback, error prevention and the other foundations above, using familiar patterns unless a different approach clearly helps.
+3. **Exercise design intelligence.** One organizing idea from the subject's world. The AI names the look it would reach for by default and asks of each choice, "Would I make this for a different product?"
+4. **Directions checkpoint.** For new work, three directions to choose from before building (see [above](#design-directions-first)).
+5. **Build with craftsmanship.** Real content, the states that matter, working controls and WCAG 2.2 AA for the web.
+6. **Verify.** Check the real interface where tools allow, fix what matters, and report what was and was not verified.
 
 ### Ambition
 
-Ambition sets how far craft and the signature moment go, never what gets built. The deliverable stays the one the brief names; anything beyond it is offered as a suggestion.
+Ambition sets how far craft goes, never what gets built. It is inferred only from words about stakes or scale, such as "quiet" or "launch", never from personality words.
 
 | Level | What it means |
 | --- | --- |
-| **Quiet** | Finish lives in states, typography and detail. The signature moment may be still. |
-| **Balanced** | One signature moment people clearly notice, plus designed transitions for the main state changes. The plan may omit a separate moment if it gives a reason from the brief; only at Showpiece must the brief itself waive it. The default. |
-| **Showpiece** | The signature moment is the centerpiece, where the brief supports it. Accessibility and reduced motion still apply. |
+| **Quiet** | Finish lives in states, typography and detail. |
+| **Balanced** | One signature moment people clearly notice. The default. |
+| **Showpiece** | The signature moment is the centerpiece and plays on first view, through motion, interaction or rich visual material. |
 
-When the brief leaves ambition blank, it is inferred only from words about stakes or scale, such as "quiet" or "launch", never from personality words, and the inference is stated.
-
-## Design modes
-
-| Mode | Purpose |
-| --- | --- |
-| **Create** | A new surface with no existing visual language to follow. |
-| **Extend** | Add to an existing product or design system. |
-| **Refine** | Improve something that exists without changing what it does. |
-| **Audit** | Review and report, without editing unless asked. |
+A signature moment comes from the subject's world and always has a reduced-motion version.
 
 ## Design systems
 
 Good design does not always mean something new. Inside an established product, consistency and familiarity are often worth more than a new direction.
 
-| Policy | Approach |
-| --- | --- |
-| **Strict** | Approved components and semantic tokens only; gaps are reported, not papered over. The default for an established system. |
-| **Controlled extension** | Follow the system and propose justified, labeled additions. |
-| **Creative freedom** | Define a coherent visual language for this audience and task, as reusable tokens. The default for new work. |
-
-Product requirements, accessibility and design system constraints outrank aesthetic preferences.
+When a design system exists, the skill uses its components and semantic tokens, and reports gaps or proposes labeled additions rather than inventing styles. Without one, it expresses the chosen direction as reusable tokens. Product requirements, accessibility and design system constraints outrank aesthetic preferences.
 
 ## Installation and platform compatibility
 
-There are two integration methods, and they are not equivalent.
-
-Main always holds the latest benchmarked version.
-
-- **The full skill** (recommended): the complete process, plus reference files loaded on demand for composition, typography, motion and interaction, art direction and assets, aesthetic range, craft, system fidelity, common defaults and the quality gate.
-- **The condensed instructions:** [one file](docs/DESIGN-INSTRUCTIONS.md) to paste into any tool's standing instructions. It is a condensed alternative that has not been benchmarked and may be less effective, because it lacks the reference files.
-
-### Full skill
-
-With the `skills` CLI:
+### With the skills CLI
 
 ```bash
 npx skills add https://github.com/djohnsonkc/inspired-design
 ```
 
-Or copy it into your agent's skills folder manually. These examples use Claude Code's location; check your platform's documentation for its own.
+### Manual installation
+
+Copy the skill folder into your agent's skills folder. These examples use Claude Code's location; check your platform's documentation for its own.
 
 macOS and Linux:
 
@@ -143,52 +145,28 @@ Copy-Item -Recurse inspired-design\skills\inspired-design "$HOME\.claude\skills\
 
 For AI apps that accept skill uploads, a release zip is planned but not yet published.
 
-### Inspired concept
+### Without skill support
 
-The companion skill lives in the same repository and installs the same way. If the `skills` CLI offers a choice of skills, select `inspired-concept` as well as, or instead of, `inspired-design`.
-
-To copy it manually, from the same clone:
-
-macOS and Linux:
-
-```bash
-cp -r inspired-design/skills/inspired-concept ~/.claude/skills/
-```
-
-Windows (PowerShell):
-
-```powershell
-Copy-Item -Recurse inspired-design\skills\inspired-concept "$HOME\.claude\skills\"
-```
-
-Then invoke it with `/inspired-concept`. It is manual-only, so the AI never starts it on its own.
-
-### Condensed instructions
-
-Paste everything below the line in [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCTIONS.md) into project or custom assistant instructions, a repository-level agent instructions file, or the start of a conversation.
+Paste the skill's instructions into your tool's standing instructions. See [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCTIONS.md).
 
 ### Compatibility
 
 | Platform | Method | Status |
 | --- | --- | --- |
-| Claude Code | Full skill | Verified |
-| Claude apps with skill upload | Full skill | Not tested |
-| OpenAI Codex | Full skill (skills CLI) or condensed instructions | Experimental |
-| ChatGPT | Condensed instructions | Not tested |
-| Cursor | Full skill (skills CLI) or condensed instructions | Experimental |
-| GitHub Copilot | Full skill (skills CLI) or condensed instructions | Experimental |
+| Claude Code | Skill | Experimental |
+| Claude apps with skill upload | Skill | Not tested |
+| OpenAI Codex | Skill (skills CLI) or pasted instructions | Experimental |
+| ChatGPT | Pasted instructions | Not tested |
+| Cursor | Skill (skills CLI) or pasted instructions | Experimental |
+| GitHub Copilot | Skill (skills CLI) or pasted instructions | Experimental |
 
-**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing. These statuses are for `inspired-design`; `inspired-concept` has not yet been benchmarked on any platform.
+**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing. The previous version was verified in Claude Code; the current version has not yet been tested on any platform.
 
 ## Quality and verification
 
-Before hand-off, the skill directs the AI to check its work in a fixed order, and a later group never excuses a failure in an earlier one:
+Before hand-off, the skill directs the AI to evaluate the real interface where tools allow, including an automated accessibility checker. It checks that the design meets the brief's purpose and success criteria, that hierarchy reflects task importance, that controls and important states work, and that it holds up at relevant screen sizes and meets accessibility and design system requirements.
 
-1. **Foundation:** purpose, hierarchy, composition, affordance, workflow, accessibility, responsiveness, content and engineering.
-2. **Identity:** design system fidelity and distinctiveness.
-3. **Polish:** craft.
-
-Where tools allow, it renders the real interface at the widths and themes that matter and checks functional behavior, interaction and accessibility, such as keyboard use, focus and every relevant state, not only the visuals. Each check is reported as **Pass**, **Needs work** or **Not verified**, with evidence; the AI is instructed never to claim verification it did not perform, and not to treat code that compiles as finished.
+It corrects consequential issues, usually in one targeted pass, and distinguishes what was inspected, tested and left unverified. The AI is instructed never to claim verification it did not perform.
 
 ## Credits and license
 

@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## What this repo is
 
-The `inspired-design` repo publishes the AI design skill of the same name, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system, and a lightweight companion, `inspired-concept`, which renders one to three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
+The `inspired-design` repo publishes the AI design skill of the same name, which helps AI agents design interfaces that are distinctive, usable, accessible and faithful to an existing design system. For new work, it first shows three design directions for a person to choose from before anything is built. Inspired Effect, LLC maintains it. The status is experimental.
 
 ## Intent
 
@@ -28,20 +28,9 @@ Protect these in every file, inside and outside `skills/`:
 
 ```
 skills/inspired-design/          The skill. This folder is what users install.
-  SKILL.md                       Process and routing. Always loaded when the skill triggers.
-  references/                    Loaded on demand:
-    composition.md               Layout judgment: weight, proportion, rhythm, density, grids, recomposition.
-    typography.md                Type judgment and font sourcing.
-    motion-and-interaction.md    Motion language, choreography, scroll, transitions, interaction, 3D, reduced motion.
-    art-direction-and-assets.md  Visual idea across imagery, asset sourcing and media craft.
-    aesthetic-range.md           Vocabulary for distinct aesthetics: what makes each convincing and what it costs.
-    craft-rules.md               Principles, platform conventions and techniques for building.
-    system-fidelity.md           Rules for working inside a design system.
-    tells.md                     Floor, Reflex and Finish defaults.
-    quality-gate.md              Evaluation dimensions, detailed checks and report format.
-  templates/DESIGN-BRIEF.md      The brief users fill in.
-skills/inspired-concept/SKILL.md  Manual-only /inspired-concept skill: one screen per direction, then stop.
-docs/DESIGN-INSTRUCTIONS.md      Condensed paste-in alternative for tools without the skill. Not an equivalent.
+  SKILL.md                       The whole process, including the directions checkpoint. Loaded every time the skill triggers.
+  templates/DESIGN-BRIEF.md      The brief users fill in, or the AI helps write.
+docs/DESIGN-INSTRUCTIONS.md      How to paste SKILL.md into tools without skill support.
 docs/SOURCES.md                  Attribution and further reading. Kept outside the skill so it is never loaded.
 README.md                        Public landing page.
 AGENTS.md                        This file. CLAUDE.md imports it.
@@ -51,8 +40,8 @@ AGENTS.md                        This file. CLAUDE.md imports it.
 
 - **Runtime files only inside `skills/inspired-design/`.** Agents may read every file in a skill folder, so anything placed there becomes context. Notes, research, changelogs and assessments go outside it.
 - **No product-specific examples inside `skills/`.** Anything there is treated as authority.
-- **Keep `SKILL.md` small.** Put detail in a reference file, and route to it from `SKILL.md`.
-- **Keep `docs/DESIGN-INSTRUCTIONS.md` in step.** When the skill's process or rules change, update the paste-in version to match.
+- **Keep `SKILL.md` small.** It is the whole skill and loads in full every time, so every addition costs on every task. Prefer tightening existing text to adding new text.
+- **Keep `docs/DESIGN-INSTRUCTIONS.md` accurate.** It tells people to paste `SKILL.md` itself, so it changes only when the skill's file layout or the paste-in steps change.
 - **Keep the name.** The skill is `inspired-design` (frontmatter `name`, folder name, and "use the inspired-design skill" in templates). The repo shares the name: `inspired-design`.
 - **Give a reason for every addition.** A new rule needs a plausible way of changing the model's output. A rule that is merely true doesn't qualify.
 - **Avoid fixed visual recipes.** Don't add example palettes, fonts or layouts that the model could copy as a house style. Teach decisions instead, with contrasting examples where needed.
@@ -71,7 +60,7 @@ AGENTS.md                        This file. CLAUDE.md imports it.
 
 Design quality is judged visually, so verify by building, not by reading.
 
-**What needs a benchmark.** Comparative benchmarking is required for any change that can affect skill behavior: anything in `skills/` that can change output, and the paste-in text below the line in `docs/DESIGN-INSTRUCTIONS.md`. Documentation corrections outside the runtime need an accuracy check against the skill, not a benchmark.
+**What needs a benchmark.** Comparative benchmarking is required for any change that can affect skill behavior: anything in `skills/` that can change output. Documentation corrections outside the runtime need an accuracy check against the skill, not a benchmark.
 
 **How to benchmark.**
 
