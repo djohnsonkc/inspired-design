@@ -18,11 +18,11 @@ Use it to create, extend, refine or evaluate web and application interfaces: pag
 
 The whole skill is one instruction file of about 1,700 words, plus a brief template.
 
-**Status: v1.** Benchmarked against the previous, larger version: comparable design quality, 0 automated accessibility violations, at roughly a quarter to a third less cost per build. Integrations other than Claude Code remain experimental.
+Provided as is, with no guarantees. Results depend on the AI model and tools you use it with.
 
 ## Quick start
 
-1. Install the skill (Windows, manual and other options are under [installation](#installation-and-platform-compatibility)):
+1. Install the skill (Windows, manual and other options are under [installation](#installation)):
 
    ```bash
    npx skills add https://github.com/djohnsonkc/inspired-design
@@ -115,7 +115,7 @@ Good design does not always mean something new. Inside an established product, c
 
 When a design system exists, the skill uses its components and semantic tokens, and reports gaps or proposes labeled additions rather than inventing styles. Without one, it expresses the chosen direction as reusable tokens. Product requirements, accessibility and design system constraints outrank aesthetic preferences.
 
-## Installation and platform compatibility
+## Installation
 
 ### With the skills CLI
 
@@ -148,19 +148,6 @@ For AI apps that accept skill uploads, a release zip is planned but not yet publ
 ### Without skill support
 
 Paste the skill's instructions into your tool's standing instructions. See [DESIGN-INSTRUCTIONS.md](docs/DESIGN-INSTRUCTIONS.md).
-
-### Compatibility
-
-| Platform | Method | Status |
-| --- | --- | --- |
-| Claude Code | Skill | Experimental |
-| Claude apps with skill upload | Skill | Not tested |
-| OpenAI Codex | Skill (skills CLI) or pasted instructions | Experimental |
-| ChatGPT | Pasted instructions | Not tested |
-| Cursor | Skill (skills CLI) or pasted instructions | Experimental |
-| GitHub Copilot | Skill (skills CLI) or pasted instructions | Experimental |
-
-**Verified:** installation and representative behavior tested. **Experimental:** an integration method exists but is not sufficiently validated. **Not tested:** no testing yet. A status changes only with evidence from this project's own testing. The previous version was verified in Claude Code; the current version has not yet been tested on any platform.
 
 ## Quality and verification
 
