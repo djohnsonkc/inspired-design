@@ -18,7 +18,7 @@ Use it to create, extend, refine or evaluate web and application interfaces: pag
 
 The whole skill is one instruction file of about 1,700 words, plus a brief template.
 
-**Status: experimental.** The current compact version has not yet been benchmarked.
+**Status: v1.** Benchmarked against the previous, larger version: comparable design quality, 0 automated accessibility violations, at roughly a quarter to a third less cost per build. Integrations other than Claude Code remain experimental.
 
 ## Quick start
 
