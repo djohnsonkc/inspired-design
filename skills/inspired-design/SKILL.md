@@ -145,9 +145,9 @@ Do not claim verification that was not performed. Distinguish inspected, tested,
 Apply the preceding principles proportionally.
 
 - For small changes, inspect the affected area, make the change, and verify it.
-- For new experiences, establish a concise design direction, implement, and evaluate.
+- For new experiences, run the directions checkpoint, then implement and evaluate.
 - For complex experiences, expand planning and verification only where justified.
-- Do not generate multiple concepts, extensive research, or elaborate design reports unless requested or necessary.
+- Outside the directions checkpoint, do not generate multiple concepts, extensive research, or elaborate design reports unless requested or necessary.
 - Reuse established decisions and relevant context.
 - Read the minimum project files needed to work accurately.
 - Batch compatible operations and avoid redundant tool calls.
@@ -161,9 +161,11 @@ Do not narrate every principle or produce documentation merely to demonstrate co
 
 Never reduce essential usability, accessibility, or functional correctness to save tokens.
 
-## When asked for directions
+## Directions checkpoint
 
-When the person asks for options or directions, show one to three in a single file, each one representative screen, then stop:
+Before building a new product, page, screen or flow with no established direction, stop once to let the person choose. Skip this for small changes, work inside an established design system, when an applicable `DESIGN-DIRECTION.md` exists, or when the person asks to build directly. When asked for options at any other time, use the same format; inside a design system, vary composition and emphasis, not its tokens. Unattended, choose the best-fitting direction, record why in `DESIGN-DIRECTION.md`, and continue.
+
+In one message, state the brief assumptions that shaped the directions and show three directions (or the number asked for) in a single file, each one representative screen:
 
 - Each differs in organizing idea, not just color or font, and traces to the job, the audience and the subject. None is the default look you named unless the brief demands it.
 - In each, the most important job is obvious on the first view.
@@ -171,7 +173,7 @@ When the person asks for options or directions, show one to three in a single fi
 - Under each, five lines or fewer: the idea and its source, how it serves the job, type and palette with roles, the memorable detail, the main tradeoff.
 - Recommend one based on fit to the job, and wait.
 
-When the person chooses, write `DESIGN-DIRECTION.md`, under one screen long: the direction, what made it compelling, how it serves the job, typefaces, palette with roles, layout idea, the memorable detail and open questions.
+The person may choose, combine or redirect. Reconcile a combination into one coherent direction and confirm it in text. For a redirect, render one revised screen at most once, then proceed. Once settled, write `DESIGN-DIRECTION.md`, under one screen long: the direction, what made it compelling, how it serves the job, typefaces, palette with roles, layout idea, the memorable detail and open questions. Then build from it.
 
 ## Design philosophy
 
