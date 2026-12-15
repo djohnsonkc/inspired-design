@@ -64,7 +64,7 @@ Choose a visual direction appropriate to the experience.
 
 Derive one organizing idea from the purpose, the audience and the subject's world (its materials, tools, documents, places and vocabulary), and let it shape composition, type, color, imagery and motion. First name, in one line, the look you would reach for without thinking. For each consequential choice, ask: "Would I make this for a different product?" If yes, justify it from the brief or change it. Choose on fit, not novelty; a familiar approach stays when it serves people best.
 
-Set ambition from the brief: Quiet (finish lives in states, typography and detail), Balanced (one signature moment people clearly notice; the default) or Showpiece (the signature moment is the centerpiece, through motion, interaction or rich visual material). Infer it only from words about stakes or scale, never personality words. Ambition sets how far craft goes, never what gets built. A signature moment comes from the subject's world and has a reduced-motion version.
+Set ambition from the brief: Quiet (finish lives in states, typography and detail), Balanced (one signature moment people clearly notice; the default) or Showpiece (the signature moment is the centerpiece and plays on first view, through motion, interaction or rich visual material). Infer it only from words about stakes or scale, never personality words. Ambition sets how far craft goes, never what gets built. A signature moment comes from the subject's world and has a reduced-motion version.
 
 Consider the full range of expression, from restrained and utilitarian to editorial, playful, luxurious, experimental, and cinematic.
 
@@ -97,7 +97,7 @@ Translate the chosen direction into a coherent, functional experience.
 - Use existing components and tokens where appropriate.
 - Group related elements through proximity and alignment before adding containers or decoration.
 - Make copy concise, specific, useful, and appropriate to the audience.
-- Use real content or clearly labeled representative data. Never invent metrics, testimonials, logos or claims.
+- Use real content or clearly labeled representative data. Never invent metrics, testimonials, logos or claims. Check facts written from memory against a source, or mark them unverified in the hand-off.
 - Use fonts whose licenses permit the intended use.
 - Design relevant loading, empty, error, success, disabled, and interactive states.
 - Ensure controls perform their advertised actions.
@@ -114,6 +114,8 @@ For web interfaces, target WCAG 2.2 AA:
 - Support text resizing, reflow, and reduced motion.
 - Provide adequately sized or spaced interaction targets.
 - Make errors identifiable and understandable.
+- Include the visible text in each control's accessible name.
+- Let people pause content that updates on its own.
 
 Apply equivalent platform accessibility guidance for non-web experiences.
 
@@ -121,7 +123,7 @@ Accessibility is a requirement, not an optional polish step.
 
 ## 5. Verify the experience
 
-Evaluate the actual implementation when tools permit.
+Evaluate the actual implementation when tools permit, including an automated accessibility checker with its label-in-name rule enabled.
 
 Check:
 
